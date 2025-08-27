@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+
+}
+body{
+    font-family: "Poppins", sans-serif;
+     font-size: 14px;
+}
+.title{
+    background-color: white;
+    color: black;
+    
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.title h1{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.wrapper{
+    background-color: rgb(231, 231, 231);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+      
+}
+
+.card{
+    max-width: 550px;
+    height: 550px;
+    background-color: white;
+    margin:30px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px;
+}
+.description{
+    margin-top: 15px;
+    margin-left: 5px;
+    margin-right: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: grey;
+}
+.number-post{
+    color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width:550px;
+    height: 400px;
+}
+b{
+    display:inline;
+}
